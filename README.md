@@ -35,12 +35,12 @@
 
 <!-- PROJECTS:START -->
 <p align="center">
+  <a href="https://github.com/cashifdev/codychat-xat-smileys"><img src="assets/cards/codychat-xat-smileys.svg" width="49%" alt="codychat-xat-smileys"></a>
   <a href="https://github.com/cashifdev/codychat-streaks"><img src="assets/cards/codychat-streaks.svg" width="49%" alt="codychat-streaks"></a>
   <a href="https://github.com/cashifdev/codychat-backdrops"><img src="assets/cards/codychat-backdrops.svg" width="49%" alt="codychat-backdrops"></a>
   <a href="https://github.com/cashifdev/codychat-shakeups"><img src="assets/cards/codychat-shakeups.svg" width="49%" alt="codychat-shakeups"></a>
   <a href="https://github.com/cashifdev/codychat-pranks"><img src="assets/cards/codychat-pranks.svg" width="49%" alt="codychat-pranks"></a>
   <a href="https://github.com/cashifdev/codychat-smart-alerts"><img src="assets/cards/codychat-smart-alerts.svg" width="49%" alt="codychat-smart-alerts"></a>
-  <a href="https://github.com/cashifdev/codychat-reactions"><img src="assets/cards/codychat-reactions.svg" width="49%" alt="codychat-reactions"></a>
 </p>
 <!-- PROJECTS:END -->
 
